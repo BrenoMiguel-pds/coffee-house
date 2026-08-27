@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cafés especiais, bebidas, pães, salgados e doces artesanais da Coffee House.">
+  <title>Coffee House</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/features.css">
+</head>
+<body>
+  <header class="header"><a class="logo" href="#inicio"><span>☕</span> Coffee House</a><nav class="navbar" aria-label="Navegação principal"><a href="#inicio">Início</a><a href="#cardapio">Cardápio</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav><button class="cart-button" id="abrir-carrinho" type="button" aria-label="Abrir carrinho">🛒 <span id="cart-count">0</span></button></header>
+  <main>
+    <section id="inicio" class="hero"><div class="hero-content"><span class="eyebrow">Café especial, feito com carinho</span><h1>Seu melhor momento começa aqui.</h1><p>Cafés selecionados, receitas autorais, pães e salgados fresquinhos em um ambiente feito para você desacelerar.</p><a href="#cardapio" class="btn">Conheça o cardápio <span>→</span></a></div></section>
+    <section id="cardapio" class="cardapio">
+      <div class="section-heading reveal"><span class="eyebrow">30 opções feitas na hora</span><h2>Nosso Cardápio</h2><p>Do café da manhã ao lanche da tarde: escolha seu favorito e aproveite.</p></div>
+      <div class="filtros" role="group" aria-label="Filtrar cardápio"><button class="filtro ativo" data-filter="todos">Todos</button><button class="filtro" data-filter="cafes">Cafés</button><button class="filtro" data-filter="bebidas">Bebidas</button><button class="filtro" data-filter="salgados">Pães e salgados</button><button class="filtro" data-filter="doces">Doces</button></div>
+
+      <h3 class="categoria-titulo">Cafés e bebidas quentes <small>8 opções</small></h3>
+      <div class="produtos" data-categoria="cafes">
+        <article class="produto"><img src="img/espresso-v2.png" alt="Café espresso" loading="lazy"><div class="produto-conteudo"><span class="tag">Clássico</span><h4>Espresso</h4><p>Intenso, encorpado e com crema dourada.</p><strong>R$ 6,00</strong></div></article>
+        <article class="produto"><img src="img/americano.png" alt="Café americano" loading="lazy"><div class="produto-conteudo"><span class="tag">Suave</span><h4>Americano</h4><p>Espresso alongado com água quente.</p><strong>R$ 8,00</strong></div></article>
+        <article class="produto"><img src="img/cappuccino-v2.png" alt="Cappuccino com espuma" loading="lazy"><div class="produto-conteudo"><span class="tag">Favorito</span><h4>Cappuccino</h4><p>Espresso, leite vaporizado, espuma e cacau.</p><strong>R$ 11,00</strong></div></article>
+        <article class="produto"><img src="img/latte.png" alt="Café latte em copo de vidro" loading="lazy"><div class="produto-conteudo"><span class="tag">Cremoso</span><h4>Latte</h4><p>Espresso suave com bastante leite vaporizado.</p><strong>R$ 12,00</strong></div></article>
+        <article class="produto"><img src="img/mocha.png" alt="Café mocha com chocolate" loading="lazy"><div class="produto-conteudo"><span class="tag">Especial</span><h4>Mocha</h4><p>Espresso, chocolate, leite e chantilly.</p><strong>R$ 14,00</strong></div></article>
+        <article class="produto"><img src="img/cafe-coado.png" alt="Café coado artesanalmente" loading="lazy"><div class="produto-conteudo"><span class="tag">Artesanal</span><h4>Café Coado</h4><p>Grãos selecionados, preparados individualmente.</p><strong>R$ 9,00</strong></div></article>
+        <article class="produto"><img src="img/macchiato.png" alt="Espresso macchiato" loading="lazy"><div class="produto-conteudo"><span class="tag">Intenso</span><h4>Macchiato</h4><p>Espresso marcado por uma delicada espuma de leite.</p><strong>R$ 9,00</strong></div></article>
+        <article class="produto"><img src="img/chocolate-quente.png" alt="Chocolate quente cremoso" loading="lazy"><div class="produto-conteudo"><span class="tag">Aconchegante</span><h4>Chocolate Quente</h4><p>Chocolate cremoso finalizado com chantilly.</p><strong>R$ 13,00</strong></div></article>
+      </div>
+
+      <h3 class="categoria-titulo">Bebidas geladas <small>5 opções</small></h3>
+      <div class="produtos" data-categoria="bebidas">
+        <article class="produto"><img src="img/cha-gelado.png" alt="Chá gelado de pêssego" loading="lazy"><div class="produto-conteudo"><span class="tag">Refrescante</span><h4>Chá Gelado</h4><p>Chá de pêssego, gelo, fruta e hortelã.</p><strong>R$ 10,00</strong></div></article>
+        <article class="produto"><img src="img/suco-laranja.png" alt="Suco natural de laranja" loading="lazy"><div class="produto-conteudo"><span class="tag">Natural</span><h4>Suco de Laranja</h4><p>Laranjas frescas espremidas na hora.</p><strong>R$ 9,00</strong></div></article>
+        <article class="produto"><img src="img/limonada.png" alt="Limonada com gelo" loading="lazy"><div class="produto-conteudo"><span class="tag">Cítrico</span><h4>Limonada</h4><p>Limão fresco, gelo e o toque certo de doçura.</p><strong>R$ 8,00</strong></div></article>
+        <article class="produto"><img src="img/frappe-caramelo.png" alt="Frappé gelado de caramelo" loading="lazy"><div class="produto-conteudo"><span class="tag">Gelado</span><h4>Frappé de Caramelo</h4><p>Café batido, chantilly e calda de caramelo.</p><strong>R$ 17,00</strong></div></article>
+        <article class="produto"><img src="img/vitamina-morango.png" alt="Vitamina cremosa de morango" loading="lazy"><div class="produto-conteudo"><span class="tag">Frutado</span><h4>Vitamina de Morango</h4><p>Morangos frescos batidos com leite.</p><strong>R$ 14,00</strong></div></article>
+      </div>
+
+      <h3 class="categoria-titulo">Pães e salgados <small>10 opções</small></h3>
+      <div class="produtos" data-categoria="salgados">
+        <article class="produto"><img src="img/pao-frances.png" alt="Pães franceses frescos" loading="lazy"><div class="produto-conteudo"><span class="tag">Quentinho</span><h4>Pão Francês</h4><p>Crocante por fora e macio por dentro.</p><strong>R$ 2,00</strong></div></article>
+        <article class="produto"><img src="img/pao-queijo.png" alt="Pães de queijo tradicionais" loading="lazy"><div class="produto-conteudo"><span class="tag">Mineirinho</span><h4>Pão de Queijo</h4><p>Porção com seis unidades douradas e macias.</p><strong>R$ 10,00</strong></div></article>
+        <article class="produto"><img src="img/croissant-v2.png" alt="Croissant amanteigado" loading="lazy"><div class="produto-conteudo"><span class="tag">Folhado</span><h4>Croissant</h4><p>Massa amanteigada, leve e muito crocante.</p><strong>R$ 10,00</strong></div></article>
+        <article class="produto"><img src="img/misto-quente.png" alt="Misto-quente de presunto e queijo" loading="lazy"><div class="produto-conteudo"><span class="tag">Clássico</span><h4>Misto-Quente</h4><p>Pão tostado, presunto e queijo derretido.</p><strong>R$ 12,00</strong></div></article>
+        <article class="produto"><img src="img/coxinha.png" alt="Coxinhas de frango" loading="lazy"><div class="produto-conteudo"><span class="tag">Brasileiro</span><h4>Coxinha</h4><p>Massa crocante com recheio de frango temperado.</p><strong>R$ 8,00</strong></div></article>
+        <article class="produto"><img src="img/empada-frango.png" alt="Empada de frango" loading="lazy"><div class="produto-conteudo"><span class="tag">Caseira</span><h4>Empada de Frango</h4><p>Massa que desmancha e recheio bem cremoso.</p><strong>R$ 8,00</strong></div></article>
+        <article class="produto"><img src="img/esfiha-carne.png" alt="Esfihas abertas de carne" loading="lazy"><div class="produto-conteudo"><span class="tag">Assada</span><h4>Esfiha de Carne</h4><p>Massa macia com carne moída bem temperada.</p><strong>R$ 8,00</strong></div></article>
+        <article class="produto"><img src="img/quiche-alho-poro.png" alt="Quiche de alho-poró" loading="lazy"><div class="produto-conteudo"><span class="tag">Delicado</span><h4>Quiche de Alho-Poró</h4><p>Massa dourada e recheio leve e cremoso.</p><strong>R$ 14,00</strong></div></article>
+        <article class="produto"><img src="img/torta-frango.png" alt="Fatia de torta de frango" loading="lazy"><div class="produto-conteudo"><span class="tag">Generosa</span><h4>Torta de Frango</h4><p>Fatia farta com frango desfiado e requeijão.</p><strong>R$ 15,00</strong></div></article>
+        <article class="produto"><img src="img/sanduiche-natural.png" alt="Sanduíche natural de frango" loading="lazy"><div class="produto-conteudo"><span class="tag">Leve</span><h4>Sanduíche Natural</h4><p>Pão integral, frango, alface, tomate e cenoura.</p><strong>R$ 13,00</strong></div></article>
+      </div>
+
+      <h3 class="categoria-titulo">Doces e sobremesas <small>7 opções</small></h3>
+      <div class="produtos" data-categoria="doces">
+        <article class="produto"><img src="img/bolo-chocolate-v2.png" alt="Bolo de chocolate com ganache" loading="lazy"><div class="produto-conteudo"><span class="tag">Irresistível</span><h4>Bolo de Chocolate</h4><p>Massa úmida, recheio cremoso e ganache.</p><strong>R$ 14,00</strong></div></article>
+        <article class="produto"><img src="img/bolo-cenoura.png" alt="Bolo de cenoura com chocolate" loading="lazy"><div class="produto-conteudo"><span class="tag">Caseiro</span><h4>Bolo de Cenoura</h4><p>Massa fofinha com cobertura de chocolate.</p><strong>R$ 12,00</strong></div></article>
+        <article class="produto"><img src="img/cheesecake-v2.png" alt="Cheesecake de frutas vermelhas" loading="lazy"><div class="produto-conteudo"><span class="tag">Leve</span><h4>Cheesecake</h4><p>Creme delicado com calda de frutas vermelhas.</p><strong>R$ 15,00</strong></div></article>
+        <article class="produto"><img src="img/brownie-v2.png" alt="Brownie de chocolate com nozes" loading="lazy"><div class="produto-conteudo"><span class="tag">Chocolate</span><h4>Brownie</h4><p>Casquinha crocante, interior cremoso e nozes.</p><strong>R$ 10,00</strong></div></article>
+        <article class="produto"><img src="img/cookie.png" alt="Cookies com gotas de chocolate" loading="lazy"><div class="produto-conteudo"><span class="tag">Artesanal</span><h4>Cookie</h4><p>Dourado por fora e macio, com muito chocolate.</p><strong>R$ 8,00</strong></div></article>
+        <article class="produto"><img src="img/brigadeiro.png" alt="Brigadeiros tradicionais" loading="lazy"><div class="produto-conteudo"><span class="tag">Brasileiro</span><h4>Brigadeiro</h4><p>Porção com quatro brigadeiros cremosos.</p><strong>R$ 9,00</strong></div></article>
+        <article class="produto"><img src="img/cinnamon-roll.png" alt="Cinnamon roll com cobertura" loading="lazy"><div class="produto-conteudo"><span class="tag">Perfumado</span><h4>Cinnamon Roll</h4><p>Pão doce de canela com cobertura cremosa.</p><strong>R$ 13,00</strong></div></article>
+      </div>
+    </section>
+    <section id="sobre" class="sobre"><div><span class="eyebrow">Nossa essência</span><h2>Café que acolhe</h2></div><p>A Coffee House nasceu para transformar uma pausa comum em um momento especial. Selecionamos bons ingredientes e preparamos cada pedido com cuidado.</p></section>
+    <section id="contato" class="contato"><span class="eyebrow">Venha nos visitar</span><h2>Esperamos por você</h2><div class="contato-grid"><p>📍 Manoel Gomes, 124</p><p>☎ 30514852</p><p>✉ contato@coffeehouse.com</p></div></section>
+  </main>
+  <footer><a class="logo" href="#inicio"><span>☕</span> Coffee House</a><p>© 2026 Coffee House — Todos os direitos reservados.</p></footer>
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="carrinho" id="carrinho" aria-label="Carrinho de pedidos" aria-hidden="true"><div class="carrinho-topo"><div><span class="eyebrow">Seu pedido</span><h2>Carrinho</h2></div><button id="fechar-carrinho" class="fechar" type="button" aria-label="Fechar carrinho">×</button></div><div id="cart-items" class="cart-items"><div class="carrinho-vazio"><span>☕</span><p>Seu carrinho está vazio.</p><small>Escolha algo gostoso no cardápio!</small></div></div><div class="carrinho-rodape"><div class="total"><span>Total</span><strong id="cart-total">R$ 0,00</strong></div><button id="finalizar-whatsapp" class="whatsapp" type="button">Finalizar pelo WhatsApp</button><button id="limpar-carrinho" class="limpar" type="button">Limpar carrinho</button></div></aside>
+  <div class="toast" id="toast" role="status" aria-live="polite">Item adicionado ao carrinho!</div>
+  <script src="js/script.js"></script>
+</body>
+</html>
